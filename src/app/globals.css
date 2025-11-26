@@ -4,15 +4,20 @@
   --background: #ffffff;
   --foreground: #171717;
   --accent-1: #52873d;
-  --container: rgb(34, 34, 34);
-  --paragraph: rgb(99, 99, 99);
-  --muted: rgb(66, 66, 66);
+  --soft-border: #4646461f;
+  --hard-border: #00000076;
+  --container: rgb(173, 173, 173);
+  --paragraph: rgb(72, 72, 72);
+  --muted: rgb(220, 220, 220);
+
   --content: 1400px;
 }
 
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
+  --color-soft-border: var(--soft-border);
+  --color-hard-border: var(--hard-border);
   --color-accent-1: var(--accent-1);
   --color-container: var(--container);
   --color-paragraph: var(--paragraph);
@@ -23,17 +28,19 @@
   --container-content: var(--content);
 }
 
-@media (prefers-color-scheme: dark) {
+/* @media (prefers-color-scheme: dark) {
   :root {
     --background: #0a0a0a;
     --foreground: #ededed;
     --accent-1: #52873d;
+    --soft-border: #ffffff32;
+    --hard-border: #ffffff76;
     --container: rgb(26, 26, 26);
     --paragraph: rgb(167, 167, 167);
     --muted: rgb(66, 66, 66);
     --content: 1400px;
   }
-}
+} */
 
 body {
   background: var(--background);
@@ -41,6 +48,15 @@ body {
   font-family: Arial, Helvetica, sans-serif;
 }
 
-p {
+/* p {
   color: var(--paragraph);
+} */
+
+.scrollbar-hide::-webkit-scrollbar {
+  display: none;
+}
+
+.scrollbar-hide {
+  -ms-overflow-style: none; /* IE dan Edge */
+  scrollbar-width: none; /* Firefox */
 }

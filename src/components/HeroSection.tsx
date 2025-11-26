@@ -9,10 +9,10 @@ export default function HeroSection() {
         <div className="flex w-full max-w-6xl mx-auto z-1">
           {/* left  */}
           <div className="w-2/5 max-lg:w-3/4 max-md:w-full duration-300 flex flex-col gap-4 items-start">
-            <h1 className="text-5xl leading-tight">
+            <h1 className="text-5xl leading-tight text-background">
               Where good Coffee and great Ideas meet!
             </h1>
-            <p>
+            <p className="text-background">
               Lorem, ipsum dolor sit amet consectetur adipisicing elit. Tempora
               nesciunt, cumque odit qui quaerat quidem placeat soluta iste
               doloremque molestias.
@@ -29,11 +29,11 @@ export default function HeroSection() {
           <div className=""></div>
         </div>
 
-        <div className="absolute w-full h-full top-0 left-0 z-0 opacity-30">
+        <div className="absolute w-full h-full top-0 left-0 z-0 bg-foreground">
           <Image
             src="/img/coffee.avif"
             alt=""
-            className="w-full h-full  object-cover"
+            className="w-full h-full  object-cover opacity-60"
             draggable={false}
             width={1920}
             height={1080}
